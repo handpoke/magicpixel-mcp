@@ -1,0 +1,10 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.handpoke/magicpixel",
+  "title": "MagicPixel",
+  "description": "Pixel art sprites from your agent: generate, reskin, turn, then edit and sync into your game.",
+  "websiteUrl": "https://magicpixel.art",
+  "repository": { "url": "https://github.com/handpoke/magicpixel-mcp", "source": "github" },
+  "version": "0.22.0",
+  "remotes": [ { "type": "streamable-http", "url": "https://magicpixel.art/mcp" } ]
+}
