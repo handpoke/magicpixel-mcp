@@ -1,12 +1,12 @@
 {
   "identifier": "handpoke-magicpixel-mcp",
   "name": "MagicPixel",
-  "version": "0.22.0",
-  "description": "Pixel art for your game, from your coding agent: generate sprites, items and tiles in your game's style, make variants, reskins and N/E/S/W directions, then edit in a full pixel art editor that syncs into your project.",
+  "version": "0.39.0",
+  "description": "Pixel art for your game, from your coding agent: generate sprites, items and tiles in your game's style, make variants, reskins, N/E/S/W directions and animations (idle, walk, attack), then edit in a full pixel art editor that syncs into your project.",
   "author": "MagicPixel",
   "authorUrl": "https://magicpixel.art",
   "homepage": "https://magicpixel.art",
   "cloudEndpoint": "https://magicpixel.art/mcp",
   "icon": "https://magicpixel.art/magicpixel_logo.png",
-  "tags": ["pixel-art", "gamedev", "sprites", "game-assets", "image-generation"]
+  "tags": ["pixel-art", "gamedev", "sprites", "game-assets", "image-generation", "animation"]
 }
