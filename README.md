@@ -2,7 +2,7 @@
 
 Pixel art for your game, from your coding agent.
 
-MagicPixel is a pixel art studio for game developers: a full editor (layers, animation timeline, palettes, sprite sheet export) with AI built in for generating, reskinning, turning and animating sprites, and sync with your game's project folder. This MCP server puts it inside Claude, Claude Code, Cursor or ChatGPT. Ask for "a 64×64 slime enemy in my game's style" and the sprite lands in your MagicPixel library and, through sync, in your project, ready to edit by hand.
+MagicPixel is a pixel art studio for game developers: a full editor (layers, animation timeline, palettes, sprite sheet export) with AI built in for generating, reskinning, turning and animating sprites, and sync with your game's project folder. This MCP server puts it inside Claude, Claude Code, Grok Build or ChatGPT. Ask for "a 64×64 slime enemy in my game's style" and the sprite lands in your MagicPixel library and, through sync, in your project, ready to edit by hand.
 
 - **Endpoint:** `https://magicpixel.art/mcp` (remote, Streamable HTTP)
 - **Auth:** OAuth sign-in on magicpixel.art, no API key
@@ -22,7 +22,7 @@ Then run `/mcp` and choose Authenticate.
 
 **ChatGPT:** developer mode → add a connector with `https://magicpixel.art/mcp`
 
-**Cursor and others:** see https://magicpixel.art/guides/connect
+**Grok Build (formerly Cursor) and others:** see https://magicpixel.art/guides/connect
 
 ```json
 {
@@ -60,7 +60,7 @@ whoami, get_generation_result, get_credit_balance, create_credit_checkout, list_
 
 Results land in your MagicPixel library, in the project and folder the agent picked, ready to edit in the editor or sync into your game.
 
-**Tools look out of date?** Call `whoami` to see the live version, then refresh the connector's tool list (Claude: Connectors → MagicPixel → Refresh tools list, then start a new chat; Cursor: toggle the server off and on).
+**Tools look out of date?** Call `whoami` to see the live version, then refresh the connector's tool list (Claude: Connectors → MagicPixel → Refresh tools list, then start a new chat; Grok Build: toggle the server off and on).
 
 ## Pricing
 
